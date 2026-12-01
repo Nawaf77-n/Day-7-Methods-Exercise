@@ -97,7 +97,7 @@ positive or zero.
      */
 
     public static boolean verify_password (String password) {
-        if (password.length() <= 8) {            //Password length
+        if (password.length() < 8) {            //Password length
             return false;
     }
         int total_digits = 0;
